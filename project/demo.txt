@@ -1,0 +1,5 @@
+FICTIONAL RESUME
+CSE student with Python, Java, SQL and Git experience. Built a student record application with SQLite and a responsive HTML/CSS interface. Practiced teamwork and testing.
+
+SAMPLE JOB DESCRIPTION
+Seeking a junior developer with Python, SQL, Git, Docker and Linux. Familiarity with testing and communication is helpful.
